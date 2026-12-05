@@ -4,7 +4,7 @@
 
 ## About me
 
-I'm an 18-year-old student of a technical schooL, studying IT. I'm learning web development, and I like turning ideas into working websites and small tools.
+I'm an 18-year-old student of a technical school, studying IT. I'm learning web development, and I like turning ideas into working websites and small tools.
 
 ## What I can do
 
@@ -20,7 +20,7 @@ I'm an 18-year-old student of a technical schooL, studying IT. I'm learning web 
 
 ## Currently learning
 
-JavaScript and web development, and building more projects.
+SQL, DB, JavaScript and web development, and building more projects.
 
 ## Contact
 
